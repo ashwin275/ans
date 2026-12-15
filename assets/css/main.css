@@ -241,11 +241,13 @@ h6 {
   margin-right: 8px;
 }
 
-.header .logo h1 {
+.header .logo h1,
+.header .logo .sitename {
   font-size: 30px;
   margin: 0;
   font-weight: 700;
   color: var(--heading-color);
+  font-family: var(--heading-font);
 }
 
 .header .cta-btn,
@@ -943,6 +945,7 @@ section,
   z-index: 3;
 }
 
+.hero h1,
 .hero h2 {
   margin: 0;
   font-size: 48px;
@@ -998,6 +1001,7 @@ section,
 }
 
 @media (max-width: 768px) {
+  .hero h1,
   .hero h2 {
     font-size: 32px;
   }
@@ -1010,6 +1014,7 @@ section,
 /*--------------------------------------------------------------
 # About Section
 --------------------------------------------------------------*/
+.about h2,
 .about h3 {
   font-weight: 700;
   font-size: 28px;
@@ -1210,6 +1215,7 @@ section,
   font-size: 48px;
 }
 
+.features .nav-link h3,
 .features .nav-link h4 {
   font-size: 18px;
   font-weight: 600;
@@ -1227,6 +1233,7 @@ section,
   border-color: var(--accent-color);
 }
 
+.features .nav-link.active h3,
 .features .nav-link.active h4 {
   color: var(--contrast-color);
 }
@@ -1501,6 +1508,7 @@ section,
   padding: 15px;
 }
 
+.portfolio .portfolio-content .portfolio-info h3,
 .portfolio .portfolio-content .portfolio-info h4 {
   font-size: 14px;
   padding: 5px 10px;

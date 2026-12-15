@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ans-tradings.com/sitemap.xml
