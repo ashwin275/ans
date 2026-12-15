@@ -1306,9 +1306,6 @@ section,
   font-weight: 700;
   margin-bottom: 15px;
   font-size: 20px;
-}
-
-.services-2 .service-item .title a {
   color: var(--heading-color);
 }
 
@@ -1322,7 +1319,7 @@ section,
   border-color: var(--accent-color);
 }
 
-.services-2 .service-item:hover .title a {
+.services-2 .service-item:hover .title {
   color: var(--accent-color);
 }
 
